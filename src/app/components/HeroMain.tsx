@@ -20,7 +20,7 @@ type SlideContent = {
 
 const slidesContent: SlideContent[] = [
   {
-    imageSrc: "/bg5.png",
+    imageSrc: "/bg5.webp",
     heading: "Two worlds. <span class=\"gold-text\">One</span> standard of excellence.",
     description1:
       "Host On PDL builds enterprise-grade software and digital infrastructure — and stewards investment access into Dubai's most trusted developments. One company, two disciplines, a single promise of precision.",
