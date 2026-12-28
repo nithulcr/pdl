@@ -57,7 +57,7 @@ const Partners = () => {
 
   return (
     <section className="py-10 lg:py-16 text-[var(--foreground)]">
-      <div className="max-w-[1320px] mx-auto px-6 flex  flex-col items-start  gap-5 justify-between mb-10">
+      <div className="max-w-[1360] mx-auto px-6 flex  flex-col items-start  gap-5 justify-between mb-10">
         <div className="w-full">
           <h2 className="text-2xl lg:text-[40px] font-medium mb-3 max-w-[560px]">Empowering Success with
             Top One&apos;s Expertise.</h2>
@@ -70,7 +70,7 @@ const Partners = () => {
           </div>
         </div>
       </div>
-      <div className="max-w-[1320px] mx-auto lg:px-6 partners-container lg:hidden px-6   ">
+      <div className="max-w-[1360] mx-auto lg:px-6 partners-container lg:hidden px-6   ">
         <div className="bg-[#F6F6F6] p-4 lg:m-0 rounded-xl">
           <Swiper
             modules={[Autoplay, Pagination]}
@@ -111,7 +111,7 @@ const Partners = () => {
         </div>
 
       </div>
-      <div className="max-w-[1320px] mx-auto hidden lg:block px-6">
+      <div className="max-w-[1360] mx-auto hidden lg:block px-6">
         <div className="  p-4 lg:p-8 partners-container rounded-2xl  bg-[#F6F6F6]">
           <div className="grid grid-cols-4 gap-4">
 

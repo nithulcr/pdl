@@ -8,7 +8,7 @@ export default function Footer() {
   
   return (
     <footer className="bg-[#121212]  text-white font-normal">
-      <div className="max-w-[1400px] mx-auto pt-14 lg:pt-24  px-6">
+      <div className="max-w-[1360px] mx-auto pt-14 lg:pt-24  px-6">
         <div className="heading flex flex-col gap-4 md:flex-row justify-between md:items-center  mx-auto mb-10 md:mb-14 border-b  border-gray-300 border-dashed pb-7">
           <div>
 
@@ -188,7 +188,7 @@ export default function Footer() {
 
 
       </div>
-      <div className='max-w-[1400px] mx-auto px-4 md:px-6 pb-14 pt-12 lg:pt-6'>
+      <div className='max-w-[1360px] mx-auto px-4 md:px-6 pb-14 pt-12 lg:pt-6'>
         <div className="text-sm text-gray-400">
           <button
            
@@ -228,7 +228,7 @@ export default function Footer() {
       
         </div>
       </div>
-      <div className='max-w-[1400px] mx-auto px-4 md:px-6'>
+      <div className='max-w-[1360px] mx-auto px-4 md:px-6'>
       <div className="border-t border-dashed border-gray-300  flex justify-between flex-wrap py-8 gap-3">
         <div className="text-xs md:text-sm">Host on PDL - Copyright 2026. All rights reserved.</div>
         <div className=" text-xs md:text-sm flex items-center gap-2 md:gap-3">

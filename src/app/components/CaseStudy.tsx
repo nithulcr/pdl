@@ -26,12 +26,7 @@ const caseStudies = [
         image: "/villa.png",
         video: "/video2.mp4",
     },
-    {
-        title: "ALHAMRA",
-        description: "Value-driven residences with flexible payment plans.",
-        image: "/villa.png",
-        video: "/video2.mp4",
-    },
+
 
 
 ];
@@ -99,7 +94,7 @@ const CaseStudy = () => {
                     <AnimatedButton href="" label="View More" className="w-fit transparent-btn2 mt-3" />
 
                 </motion.div>
-                <div className="grid md:grid-cols-3 lg:grid-cols-4  gap-6">
+                <div className="grid md:grid-cols-3   gap-6">
                     {caseStudies.map((item, idx) => (
                         <div
                             className="case-col group  overflow-hidden  transition-shadow duration-200"
@@ -127,7 +122,7 @@ const CaseStudy = () => {
                             </div>
                             <div className="px-4">
                                 <h5 className="text-2xl  mb-2">{item.title}</h5>
-                                <p className="font-light max-w-[500px] text-lg">{item.description}</p>
+                                <p className="font-light max-w-[500px] text-lg md:text-[19px] leading-tight">{item.description}</p>
                             </div>
                         </div>
                     ))}

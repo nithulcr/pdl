@@ -17,14 +17,14 @@ import SignatureIcon from "../components/SignatureIcon";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 const caseStudies = [
-  { name: "Raju Padinhatayil", position: "CEO and Founder", image: "/ceo.png" },
-  { name: "Nithul KP", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Arjun", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Abhishek", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Nikhil", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Akhil", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Vyshnav", position: "Frontend Developer", image: "/ceo.png" },
-  { name: "Gokul", position: "Frontend Developer", image: "/ceo.png" },
+  { name: "Raju Padinhatayil", position: "CEO and Founder", image: "/raju.png" },
+  { name: "Nithul KP", position: "Frontend Developer", image: "/ceo-pdl.png" },
+  { name: "Arjun", position: "Frontend Developer", image: "/raju.png" },
+  { name: "Abhishek", position: "Frontend Developer", image: "/ceo-pdl.png" },
+  { name: "Nikhil", position: "Frontend Developer", image: "/raju.png" },
+  { name: "Akhil", position: "Frontend Developer", image: "/ceo-pdl.png" },
+  { name: "Vyshnav", position: "Frontend Developer", image: "/raju.png" },
+  { name: "Gokul", position: "Frontend Developer", image: "/ceo-pdl.png" },
 ];
 
 const Team = () => {
@@ -38,7 +38,7 @@ const Team = () => {
       id="Team"
       className="team bg-[var(--background2)]  section overflow-hidden py-14 lg:py-24"
     >
-      <div className="max-w-[1400px] mx-auto px-4 md:px-6">
+      <div className="max-w-[1360px] mx-auto px-4 md:px-6">
         {/* Heading + Arrows */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -49,10 +49,10 @@ const Team = () => {
         >
           <div className="max-w-[500px] flex flex-col gap-2">
             <div className="flex  gap-2 text-site mb-3 uppercase text-sm  md:justify-start">
-                        <SignatureIcon width={20} height={20} />
+              <SignatureIcon width={20} height={20} />
 
-                      Our Team
-                    </div>
+              Our Team
+            </div>
             <h2
               ref={fadeRef}
               className="text-3xl lg:text-[54px]  mb-2 leading-none"
@@ -97,7 +97,7 @@ const Team = () => {
           {caseStudies.map((item) => (
             <SwiperSlide key={item.name}>
               <div className=" case-col group hover:-translate-y-[5px] overflow-hidden bg-[#fffdf3] transition-all duration-300 relative">
-                
+
                 {/* Image */}
                 <div className="w-full aspect-[1.2/1.3] relative overflow-hidden bg-gray-100">
                   <Image

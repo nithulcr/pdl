@@ -98,7 +98,7 @@ export default function ProjectLocations() {
   return (
     <>
       <Header />
-      <section className="py-14 lg:py-24  relative top-shape overflow-hidden">
+      <section className="pb-14 pt-24 lg:pt-40 lg:pb-24  relative top-shape overflow-hidden">
         <Image
           src="/building.png"
           alt="building"

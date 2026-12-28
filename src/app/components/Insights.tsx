@@ -28,7 +28,7 @@ export default function Insights() {
     useStaggeredFadeUp(fadeRef as React.RefObject<HTMLElement>);
     return (
         <section className=" bg-[var(--background2)] py-14 lg:py-24 rounded-3xl relative top-shape overflow-hidden">
-            <div className="max-w-[1320px] mx-auto px-4 md:px-6 flex flex-col-reverse lg:grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div className="max-w-[1360] mx-auto px-4 md:px-6 flex flex-col-reverse lg:grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
                 <div className="flex flex-col">
                     <motion.div
@@ -52,7 +52,7 @@ export default function Insights() {
                                 {/* Host On PDL began as a technology studio and grew into something rarer: a firm trusted equally by enterprise clients who need software that performs, and by investors who need a partner that understands the UAE property market from the inside.
                                 <br />
                                 <br /> */}
-                                Today we operate two disciplines under one standard — engineering teams shipping web, mobile and cloud products, and an advisory desk working directly with SOBHA Realty, Binghatti, Danube Properties and Al Hamra to place client capital into the right development, at the right stage.</p>
+                                Today we operate two disciplines under one standard — engineering teams shipping web, mobile and cloud products, and an advisory desk working directly with SOBHA Realty, Binghatti and Danube Properties  to place client capital into the right development, at the right stage.</p>
                         </div>
                         <div className="grid  gap-4 max-w-[500px]">
                             {features.map((item, index) => (
@@ -105,8 +105,8 @@ export default function Insights() {
                         />
                     </div>
                     <div className="bg-[var(--siteColor)] max-w-[300px] p-4 lg:p-7 absolute left-0 bottom-0 text-white space-y-2 md:space-y-3">
-                        
-                        
+
+
                         <div className="flex items-center gap-2   uppercase text-sm md:text-md   relative">
                             <span className="text-3xl md:text-5xl font-black gold-text">7+</span>
                         </div>

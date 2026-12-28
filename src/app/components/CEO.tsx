@@ -9,7 +9,7 @@ export default function CEO() {
   return (
 
     <section className="bg-[var(--background2)] py-14 lg:py-24">
-      <div className="max-w-[1200px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center">
+      <div className="max-w-[1250px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center">
         <div className="relative flex justify-center  lg:flex h-full">
 
           <Image
@@ -49,10 +49,15 @@ export default function CEO() {
             <span>Founder And CEO, HOST ON PDL</span>
           </div>
 
-          <p className="leading-relaxed text-justify font-light2 text-sm md:text-md">
-           Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry&apos;s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum
+          <p className="leading-relaxed text-justify font-light">
+            Raju Padinhattayil is the Founder and CEO of HOST ON PDL, with more than 15 years of experience in website development, digital technology, business development and online marketing.
+            Under his leadership, HOST ON PDL has evolved from a website development company in Kerala, India, into an international technology and real estate services business.
+            Recognising the growing influence of digital technology in the property industry, he expanded the company's operations into real estate more than six years ago.
+            His vision is to combine artificial intelligence, performance marketing, automation and real estate expertise to create a more efficient and customer-focused property-buying experience.
+            Today, his focus remains on technological innovation, developer partnerships, international market expansion and sustainable business growth.
+
           </p>
-          
+
 
           <AnimatedButton href="https://wa.me/+919846272623" label="Message on Whatsapp" className="w-fit text-white lg:mt-2 whatsapp-btn" />
 

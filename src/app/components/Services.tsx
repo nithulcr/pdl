@@ -18,7 +18,7 @@ const ServicesDataEn = [
   {
     id: "01",
     img: '/hero1.png',
-     icon: '/binghatti2.png',
+    icon: '/binghatti2.png',
     title: <>Binghatti</>,
     description: "Binghatti creates iconic hyper-properties through innovative design.",
     link: "#",
@@ -26,7 +26,7 @@ const ServicesDataEn = [
   {
     id: "02",
     img: '/hero2.png',
- icon: '/danube2.png',
+    icon: '/danube2.png',
     title: <>Danube Properties</>,
     description: "The Group runs award-winning brands including Danube Building Materials, Danube Home, and Alucopanel.",
     link: "#",
@@ -42,17 +42,9 @@ const ServicesDataEn = [
     description: "We focus on craftsmanship and detailing is a part of our legacy, spanning five decades.",
     link: "#",
   },
-  
-  {
-    id: "04",
-    img: '/hero3.png',
 
-    icon: '/partners/al-hamra2.svg',
-    title: <>ALHAMRA</>,
-    description: "We focus on craftsmanship and detailing is a part of our legacy, spanning five decades.",
-    link: "#",
-  },
- 
+
+
 
 
 
@@ -75,16 +67,16 @@ const Services = () => {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.5 }} className="heading flex flex-col items-center  text-white max-w-[700px] mx-auto mb-14 mx-auto px-6">
           <div className="flex items-center gap-2 mb-3 uppercase text-sm white-icon">
-           <SignatureIcon width={20} height={20} />
+            <SignatureIcon width={20} height={20} />
 
-           Dubai, Abu Dhabi, and Ras Al Khaimah
+            Dubai, Abu Dhabi, and Ras Al Khaimah
           </div>
           <h2 ref={fadeRef} className="text-center  fade-up-stagger text-3xl lg:text-[46px] font-medium mb-1 leading-tight  ">
-           Invest in Dubai Real Estate.
-        Secure Your Future.
+            Invest in Dubai Real Estate.
+            Secure Your Future.
           </h2>
           <p className="text-center text-white/60 font-light">HOST ON PDL.COM, we are proud to be an Official Channel Partner of some of Dubai&apos;s most trusted and renowned real estate developers, including Sobha Realty, Danube Properties, and Binghatti Developers.</p>
-          
+
         </motion.div>
         <div className="service-slide">
           <Swiper
@@ -117,7 +109,7 @@ const Services = () => {
                 slidesPerView: 2.5,
                 spaceBetween: 20,
               },
-             
+
             }}
             className="mySwiper cursor-grab"
           >
@@ -131,8 +123,8 @@ const Services = () => {
                   </div>
 
                   <div className=" md:h-18 h-12 z-1 group-hover:opacity-0 flex ">
-                   
-                     <Image src={choose.icon || "/logo-white.png"} alt="service" width={100} height={70} className="h-[70px] w-fit max-w-[150px] object-start object-contain" />
+
+                    <Image src={choose.icon || "/logo-white.png"} alt="service" width={100} height={70} className="h-[70px] w-fit max-w-[150px] object-start object-contain" />
                   </div>
 
 

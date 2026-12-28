@@ -1,19 +1,11 @@
-import { Metadata, ResolvingMetadata } from 'next';
-import HomePageClient from './components/HomePageClient';
+import type { Metadata } from "next";
+import HomePageClient from "./components/HomePageClient";
 
-
-export async function generateMetadata(
-  parent: ResolvingMetadata
-): Promise<Metadata> {
-
-  const metadata: Metadata = {
-    title: 'Host on PDL',
-    description: '',
-    keywords: '',
-  };
-
-  return metadata;
-}
+export const metadata: Metadata = {
+  title: "Host on PDL",
+  description: "",
+  keywords: "",
+};
 
 export default function HomePage() {
   return <HomePageClient />;

@@ -12,25 +12,24 @@ import PhoneIcon from "./PhoneIcon";
 
 const navItems = [
     { href: "/", label: "Home" },
-    { href: "", label: "About us" },
+    { href: "/AboutUs", label: "About us" },
 
 
     {
         label: "Projects",
-        href: "#",
+        href: "/Projects",
         submenu: [
-            { href: "", label: "Binghati" },
-            { href: "", label: "Danube Properties" },
-            { href: "", label: "Sobha Realty" },
-            { href: "", label: "ALHAMRA" },
+            { href: "/Projects", label: "Binghati" },
+            { href: "/Projects", label: "Danube Properties" },
+            { href: "/Projects", label: "Sobha Realty" },
 
 
 
         ],
     },
-    { href: "", label: "IT & Digital Services" },
-    { href: "", label: "Blogs" },
-    { href: "", label: "Contact" },
+    { href: "/it-digital-services", label: "IT & Digital Services" },
+
+    { href: "/ContactUs", label: "Contact" },
 ];
 
 export default function Header() {
@@ -197,7 +196,7 @@ export default function Header() {
                                                 transition={{ duration: 0.2 }}
                                                 className="absolute top-full left-1/2 -translate-x-1/2 w-[80vw] max-w-5xl bg-white  shadow-lg z-60"
                                             >
-                                                <div className="p-6 grid grid-cols-4 gap-x-8 gap-y-1">
+                                                <div className="p-6 grid grid-cols-3 gap-x-8 gap-y-1">
                                                     {item.submenu.map((subItem) => (
                                                         <Link
                                                             key={subItem.label}

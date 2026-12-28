@@ -33,7 +33,7 @@ export default function Insights() {
     useStaggeredFadeUp(fadeRef as React.RefObject<HTMLElement>);
     return (
         <section className=" bg-[var(--background2)] py-14 lg:py-24 rounded-3xl relative top-shape overflow-hidden">
-            <div className="max-w-[1400px] mx-auto px-4 md:px-6 flex flex-col-reverse lg:grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div className="max-w-[1360px] mx-auto px-4 md:px-6 flex flex-col-reverse lg:grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
                 <div className="flex flex-col">
                     <motion.div
@@ -56,7 +56,7 @@ export default function Insights() {
                             <p className="text-black/60 font-light text-[15px] text-justify">
                                 Host On PDL began as a technology studio and grew into something rarer: a firm trusted equally by enterprise clients who need software that performs, and by investors who need a partner that understands the UAE property market from the inside.
                                 <br />
-                                Today we operate two disciplines under one standard — engineering teams shipping web, mobile and cloud products, and an advisory desk working directly with SOBHA Realty, Binghatti, Danube Properties and Al Hamra to place client capital into the right development, at the right stage.</p>
+                                Today we operate two disciplines under one standard — engineering teams shipping web, mobile and cloud products, and an advisory desk working directly with SOBHA Realty, Binghatti and Danube Properties  to place client capital into the right development, at the right stage.</p>
                         </div>
                         <div className="space-y-8">
                             {features.map((item, index) => (
