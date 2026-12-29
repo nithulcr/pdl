@@ -59,7 +59,7 @@ export default function ContactSection() {
                 </span>
                 <div className="flex flex-col gap-1 text-center">
                   <span className="text-site text-lg">Our Location</span>
-                  <span className="text-1 text-sm font-light">Second Floor Thavakkara Complex, Thavakkara, Kannur - 2, Kerala 670002, India</span>
+                  <span className="text-1 text-sm font-light">2 nd Floor Thavakkara Complex, Thavakkara Road, Kannur - 2,  Kerala India - 670 002</span>
                 </div>
               </li>
 
@@ -75,7 +75,7 @@ export default function ContactSection() {
                 </span>
                 <div className="flex flex-col gap-1 text-center">
                   <span className="text-site text-lg">Connect with Mail</span>
-                  <a href="mailto:hpdl0007@gmail.com" className="text-1 text-sm font-light">hpdl0007@gmail.com</a>
+                  <a href="mailto:rajmnc@gmail.comil.com" className="text-1 text-sm font-light">rajmnc@gmail.com</a>
                   <a href="mailto:rajup@hostonpdl.com" className="text-1 text-sm font-light">rajup@hostonpdl.com</a>
                 </div>
               </li>

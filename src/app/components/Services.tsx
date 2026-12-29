@@ -118,7 +118,7 @@ const Services = () => {
                 <div
                   className="group bg-[#101010] rounded-2xl lg:rounded-3xl p-7 sm:p-9  relative h-full min-h-[240px] lg:min-h-[330px] flex flex-col justify-between relative overflow-hidden"
                 >
-                  <div className="absolute w-full h-full left-0 top-0 service-card-overlay lg:opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                  <div className="absolute w-full h-full left-0 top-0 service-card-overlay group-hover:scale-105 transition duration-500">
                     <Image src={choose.img || "/service1.png"} alt="service" width={400} height={400} className="object-cover w-full h-full" />
                   </div>
 
@@ -129,15 +129,15 @@ const Services = () => {
 
 
                   <div className="relative z-1">
-                    <h3 className="text-lg md:text-xl uppercase leading-tight font-semibold text-white mt-2 group-hover:opacity-0 lg:block hidden transition-all duration-500">{choose.title}</h3>
-                    <p className="text-xs text-[#D9D9D9] sm:text-sm lg:mt-2 font-light max-w-[300px] mt-2 group-hover:opacity-0 lg:block hidden transition-all duration-500">{choose.description}</p>
+                    <h3 className="text-lg md:text-xl uppercase leading-tight font-semibold text-white mt-2 group-hover:opacity-0 transition-all duration-500">{choose.title}</h3>
+                    <p className="text-xs text-[#D9D9D9] sm:text-sm lg:mt-2 font-light max-w-[300px] mt-2 group-hover:opacity-0 transition-all duration-500">{choose.description}</p>
                     {/* Description */}
-                    <div className="absolute bottom-[0px] z-1  lg:h-0 lg:opacity-0 translate-y-4 group-hover:opacity-100 group-hover:h-auto group-hover:translate-y-0 transition-all duration-500 overflow-hidden">
+                    {/* <div className="absolute bottom-[0px] z-1  lg:h-0 lg:opacity-0 translate-y-4 group-hover:opacity-100 group-hover:h-auto group-hover:translate-y-0 transition-all duration-500 overflow-hidden">
                       <h3 className="text-lg uppercase md:text-xl leading-tight font-semibold text-white mt-2 ">{choose.title}</h3>
                       <p className="text-xs text-[#D9D9D9] sm:text-sm lg:mt-2 font-light max-w-[250px] mt-2">{choose.description}</p>
 
-                      {/* <AnimatedButton href="{choose.link}" label="Learn More" className="w-fit transparent-btn2 mt-3" /> */}
-                    </div>
+                      <AnimatedButton href="{choose.link}" label="Learn More" className="w-fit transparent-btn2 mt-3" />
+                    </div> */}
                   </div>
                 </div>
               </SwiperSlide>

@@ -5,7 +5,7 @@ import AnimatedButton from "./AnimatedButton";
 
 
 export default function Footer() {
-  
+
   return (
     <footer className="bg-[#121212]  text-white font-normal">
       <div className="max-w-[1360px] mx-auto pt-14 lg:pt-24  px-6">
@@ -72,30 +72,30 @@ export default function Footer() {
               </h2>
               <ul className="space-y-3 mt-8">
 
-         
-               
+
+
                 <Link href="/" className="flex gap-4 text-[15px]">
-                  
+
                   About Us
                 </Link>
                 <Link href="/" className="flex gap-4 text-[15px]">
-                 
+
                   Projects
 
                 </Link>
                 <Link href="/" className="flex gap-4 text-[15px]">
-                 
+
 
                   Services
                 </Link>
-                
-                
+
+
                 <Link href="/" className="flex gap-4 text-[15px]">
-                 
-                Contact Us
+
+                  Contact Us
 
                 </Link>
-               
+
               </ul>
             </div>
             <div className="">
@@ -106,25 +106,25 @@ export default function Footer() {
               <ul className="space-y-3 mt-8">
 
                 <li className="flex gap-4 text-[15px]">
-                 
+
 
                   Blogs
                 </li>
-                 <li className="flex gap-4 text-[15px]">
-                 
+                <li className="flex gap-4 text-[15px]">
+
                   Careers
                 </li>
-                        <li className="flex gap-4 text-[15px]">
-                 
+                <li className="flex gap-4 text-[15px]">
+
 
                   Blogs
                 </li>
-                 <li className="flex gap-4 text-[15px]">
-                
+                <li className="flex gap-4 text-[15px]">
+
 
                   Careers
                 </li>
-                
+
               </ul>
             </div>
           </div>
@@ -160,7 +160,7 @@ export default function Footer() {
                 </span>
                 <div className="flex flex-col gap-1">
                   <span className="opacity-60 text-[14px]">Connect with Mail</span>
-                  <a href="mailto:business@HostonPDL.com" className="">hpdl0007@gmail.com</a>
+                  <a href="mailto:rajmnc@gmail.com" className="">rajmnc@gmail.com</a>
                   <a href="mailto:rajup@hostonpdl.com" className="">rajup@hostonpdl.com</a>
 
                 </div>
@@ -175,7 +175,7 @@ export default function Footer() {
                 </span>
                 <div className="flex flex-col gap-1">
                   <span className="opacity-60 text-[14px]">Our Location</span>
-                  <span className="">Second FLoor Thavakkara Complex, Thavakkara, Kannur - 2, Kerala 670002, India</span>
+                  <span className="">2 nd Floor Thavakkara Complex, Thavakkara Road, Kannur - 2,  Kerala India - 670 002</span>
                 </div>
               </li>
             </ul>
@@ -191,55 +191,55 @@ export default function Footer() {
       <div className='max-w-[1360px] mx-auto px-4 md:px-6 pb-14 pt-12 lg:pt-6'>
         <div className="text-sm text-gray-400">
           <button
-           
+
             className="text-[16px] underline mb-2 "
           >
-           Disclaimer
+            Disclaimer
           </button>
 
-    
-            <div className="mt-3 space-y-3 leading-relaxed text-justify font-light2">
-              <p>
-                HOST ON PDL strives to present accurate and up-to-date information on this website.
-                However, we do not guarantee the completeness, accuracy, or reliability of any project details,
-                pricing, availability, or related information displayed. All content is provided for general informational purposes only.
-              </p>
 
-              <p>
-                Users are advised to independently verify all information, including project specifications, approvals,
-                pricing, and availability, directly with the respective developers, authorized channel partners, or brokers before making any property-related decisions.
-              </p>
+          <div className="mt-3 space-y-3 leading-relaxed text-justify font-light2">
+            <p>
+              HOST ON PDL strives to present accurate and up-to-date information on this website.
+              However, we do not guarantee the completeness, accuracy, or reliability of any project details,
+              pricing, availability, or related information displayed. All content is provided for general informational purposes only.
+            </p>
 
-              <p>
-                HOST ON PDL acts as a preferred marketing and channel partner, collaborating with developers,
-                channel partners, and brokers across India, the United Arab Emirates, and other international markets.
-                We do not claim ownership of any project and do not make any representations or warranties regarding the same.
-              </p>
+            <p>
+              Users are advised to independently verify all information, including project specifications, approvals,
+              pricing, and availability, directly with the respective developers, authorized channel partners, or brokers before making any property-related decisions.
+            </p>
 
-              <p>
-                HOST ON PDL, its directors, employees, agents, and affiliates shall not be held liable for any actions taken,
-                decisions made, or any direct or indirect loss, cost, or expense incurred by users relying on the information provided on this website.
-              </p>
+            <p>
+              HOST ON PDL acts as a preferred marketing and channel partner, collaborating with developers,
+              channel partners, and brokers across India, the United Arab Emirates, and other international markets.
+              We do not claim ownership of any project and do not make any representations or warranties regarding the same.
+            </p>
 
-              <p>
-                By using this website, you acknowledge and agree to the terms of this disclaimer.
-              </p>
-            </div>
-      
+            <p>
+              HOST ON PDL, its directors, employees, agents, and affiliates shall not be held liable for any actions taken,
+              decisions made, or any direct or indirect loss, cost, or expense incurred by users relying on the information provided on this website.
+            </p>
+
+            <p>
+              By using this website, you acknowledge and agree to the terms of this disclaimer.
+            </p>
+          </div>
+
         </div>
       </div>
       <div className='max-w-[1360px] mx-auto px-4 md:px-6'>
-      <div className="border-t border-dashed border-gray-300  flex justify-between flex-wrap py-8 gap-3">
-        <div className="text-xs md:text-sm">Host on PDL - Copyright 2026. All rights reserved.</div>
-        <div className=" text-xs md:text-sm flex items-center gap-2 md:gap-3">
-          <Link href="/terms_and_conditions">Terms and Conditions</Link>
-         |
-          <Link href="/Legal_Desclaimer">Legal Desclaimer</Link>
-          |
-          <Link href="/Privacy_Policy">Privacy Policy</Link>
+        <div className="border-t border-dashed border-gray-300  flex justify-between flex-wrap py-8 gap-3">
+          <div className="text-xs md:text-sm">Host on PDL - Copyright 2026. All rights reserved.</div>
+          <div className=" text-xs md:text-sm flex items-center gap-2 md:gap-3">
+            <Link href="/terms_and_conditions">Terms and Conditions</Link>
+            |
+            <Link href="/Legal_Desclaimer">Legal Desclaimer</Link>
+            |
+            <Link href="/Privacy_Policy">Privacy Policy</Link>
 
+          </div>
         </div>
-      </div>
       </div>
     </footer>
   );

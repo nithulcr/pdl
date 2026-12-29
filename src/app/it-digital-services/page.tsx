@@ -3,6 +3,8 @@
 import Image from "next/image";
 import React from "react";
 import { motion } from "framer-motion";
+import Services from "../components/Services";
+
 import {
   Anchor,
   AppWindow,
@@ -103,28 +105,18 @@ const techServices = [
   },
   {
     id: "11",
-    title: "Graphic Design & Creative Solutions",
+    title: "Graphic Design &  Solutions",
     category: "Creative",
     icon: PenTool,
   },
-  {
-    id: "12",
-    title: "CRM Integration",
-    category: "Sales Systems",
-    icon: Database,
-  },
+
   {
     id: "13",
     title: "AI-Powered Business Automation",
     category: "AI Workflows",
     icon: Bot,
   },
-  {
-    id: "14",
-    title: "Website Maintenance & Technical Support",
-    category: "Care & Uptime",
-    icon: Wrench,
-  },
+
 ];
 
 const globalMarkets = [
@@ -155,7 +147,7 @@ const globalMarkets = [
   },
   {
     id: "06",
-    name: "Other international markets",
+    name: "Other International Markets",
     tag: "Cross-Border Delivery",
   },
 ];
@@ -238,12 +230,12 @@ export default function ITDigitalServicesPage() {
           className="object-cover w-[150px] lg:w-[320px] opacity-25 absolute bottom-0 right-0 pointer-events-none"
         />
         <div className="max-w-[1360px] mx-auto px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="grid max-w-[850px] gap-10 lg:gap-14 items-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="lg:col-span-7 flex flex-col text-left"
+              className="flex flex-col text-left"
             >
               <h5 className="bg-[var(--siteColor)] w-fit px-3 py-1 mb-4 uppercase text-xs md:text-sm tracking-wider text-white">
                 IT &amp; Digital Services
@@ -253,7 +245,7 @@ export default function ITDigitalServicesPage() {
                 From Digital Innovation to Intelligent Real Estate Solutions
               </h1>
 
-              <div className="space-y-4 text-black/75 font-light text-base md:text-lg leading-relaxed max-w-[680px]">
+              <div className="space-y-4 text-black/75 font-light text-base md:text-lg leading-relaxed">
                 <p>
                   Over the past 15 years, HOST ON PDL has grown into an experienced website development and digital solutions company, serving businesses across multiple industries and international markets.
                 </p>
@@ -280,48 +272,7 @@ export default function ITDigitalServicesPage() {
               </div>
             </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.1 }}
-              className="lg:col-span-5 relative"
-            >
-              <div className="relative overflow-hidden border border-black/10 bg-white p-3">
-                <Image
-                  src="/it.jpg"
-                  alt="Technology & Digital Solutions by HOST ON PDL"
-                  width={900}
-                  height={900}
-                  className="w-full aspect-[4/4.2] object-cover"
-                />
-                <div className="grid grid-cols-3 border-t border-black/10 mt-3 pt-4 pb-2 px-2 gap-2">
-                  <div>
-                    <div className="text-2xl lg:text-3xl font-bold text-[var(--siteColor)]">
-                      15+
-                    </div>
-                    <div className="text-xs text-black/60 font-light">
-                      Years Experience
-                    </div>
-                  </div>
-                  <div className="border-l border-black/10 pl-3">
-                    <div className="text-2xl lg:text-3xl font-bold text-[var(--siteColor)]">
-                      500+
-                    </div>
-                    <div className="text-xs text-black/60 font-light">
-                      Websites Built
-                    </div>
-                  </div>
-                  <div className="border-l border-black/10 pl-3">
-                    <div className="text-2xl lg:text-3xl font-bold text-[var(--siteColor)]">
-                      6+
-                    </div>
-                    <div className="text-xs text-black/60 font-light">
-                      Years in Realty
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+
           </div>
         </div>
       </section>
@@ -345,7 +296,7 @@ export default function ITDigitalServicesPage() {
                 Our Business Divisions
               </h2>
             </div>
-            <p className="text-black/65 font-light max-w-[460px] text-sm md:text-base leading-relaxed">
+            <p className="text-black/65 font-light max-w-[500px] md:text-right text-sm md:text-base leading-relaxed">
               Two synergistic pillars delivering end-to-end digital transformation and cross-border property advisory under one roof.
             </p>
           </motion.div>
@@ -357,9 +308,8 @@ export default function ITDigitalServicesPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45 }}
-              className="group bg-[var(--foreground)] text-white p-8 lg:p-10 border border-black/10 relative overflow-hidden flex flex-col justify-between transition-all duration-300 top-0 hover:-top-1"
+              className="group bg-[var(--background2)] text-[var(--siteColor)] p-8 lg:p-10 border border-black/10 hover:border-black/30 relative overflow-hidden flex flex-col justify-between transition-all duration-300 top-0 hover:-top-1"
             >
-              <span className="absolute top-0 left-0 h-[3px] w-20 bg-[var(--siteColor3)] group-hover:w-full transition-all duration-500" />
               <div>
                 <div className="flex items-center justify-between mb-6">
                   <span className="text-xs uppercase tracking-[0.2em] text-[var(--siteColor3)]">
@@ -370,13 +320,13 @@ export default function ITDigitalServicesPage() {
                 <h3 className="text-2xl lg:text-3xl font-semibold mb-3">
                   01. Technology &amp; Digital Solutions
                 </h3>
-                <p className="text-white/70 font-light leading-relaxed">
+                <p className="text-black/70 font-light leading-relaxed">
                   Full-spectrum website engineering, custom software, SEO, AI-powered automation, CRM integration, and digital marketing tailored for international businesses.
                 </p>
               </div>
-              <div className="mt-8 pt-5 border-t border-white/10 flex items-center justify-between text-xs uppercase tracking-wider text-white/60 group-hover:text-[var(--siteColor3)] transition-colors">
+              <div className="mt-8 pt-5 border-t border-black/10 flex items-center justify-between text-xs uppercase tracking-wider group-hover:text-[var(--siteColor3)] transition-colors">
                 <span>14 Core Technology Services</span>
-                <span>Explore Division &rarr;</span>
+                <span>Explore Division </span>
               </div>
             </motion.a>
 
@@ -388,13 +338,12 @@ export default function ITDigitalServicesPage() {
               transition={{ duration: 0.45, delay: 0.08 }}
               className="group bg-[var(--background2)] text-[var(--siteColor)] p-8 lg:p-10 border border-black/10 hover:border-black/30 relative overflow-hidden flex flex-col justify-between transition-all duration-300 top-0 hover:-top-1"
             >
-              <span className="absolute top-0 left-0 h-[3px] w-20 bg-[var(--siteColor3)] group-hover:w-full transition-all duration-500" />
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <span className="text-xs uppercase tracking-[0.2em] text-black/55">
+                  <span className="text-xs uppercase tracking-[0.2em] text-[var(--siteColor3)]">
                     Division 02
                   </span>
-                  <Building size={22} className="text-[var(--siteColor)]" />
+                  <Building size={22} className="text-[var(--siteColor3)]" />
                 </div>
                 <h3 className="text-2xl lg:text-3xl font-semibold mb-3">
                   02. Real Estate &amp; Property Services
@@ -403,9 +352,9 @@ export default function ITDigitalServicesPage() {
                   Strategic residential property advisory, developer project access, NRI support, and technology-assisted discovery across the UAE, GCC, and India.
                 </p>
               </div>
-              <div className="mt-8 pt-5 border-t border-black/10 flex items-center justify-between text-xs uppercase tracking-wider text-black/60 group-hover:text-[var(--siteColor)] transition-colors">
+              <div className="mt-8 pt-5 border-t border-black/10 flex items-center justify-between text-xs uppercase tracking-wider group-hover:text-[var(--siteColor3)] transition-colors">
                 <span>12 Property Advisory Services</span>
-                <span>Explore Division &rarr;</span>
+                <span>Explore Division </span>
               </div>
             </motion.a>
           </div>
@@ -431,10 +380,10 @@ export default function ITDigitalServicesPage() {
                 Division 01
               </div>
               <h2 className="text-3xl lg:text-[50px] font-medium leading-none">
-                01. Technology &amp; <span className="gold-text">Digital Solutions</span>
+                Technology &amp; <span className="gold-text">Digital Solutions</span>
               </h2>
             </div>
-            <p className="text-white/65 font-light max-w-[440px] text-sm md:text-base leading-relaxed">
+            <p className="text-white/65 font-light max-w-[440px] text-sm md:text-right md:text-base leading-relaxed">
               Creative design, technical architecture, search visibility, and intelligent automation built to accelerate business performance.
             </p>
           </motion.div>
@@ -466,32 +415,33 @@ export default function ITDigitalServicesPage() {
               );
             })}
 
-            {/* 15th Grid Slot: Custom Consultation Anchor */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.4, delay: 0.15 }}
-              className="md:col-span-2 lg:col-span-1 bg-[#17140d] border border-[var(--siteColor3)]/50 p-6 lg:p-7 flex flex-col justify-between"
-            >
-              <div>
-                <span className="text-xs uppercase tracking-[0.18em] text-[var(--siteColor3)] block mb-4">
-                  Tailored Scope
-                </span>
-                <h3 className="text-xl font-semibold mb-2">
-                  Need a Custom Digital Platform?
-                </h3>
-                <p className="text-sm text-white/70 font-light leading-relaxed mb-6">
-                  Combine web engineering, SEO, CRM, and AI automation into one cohesive system for your business.
-                </p>
-              </div>
-              <AnimatedButton
-                href="/ContactUs"
-                label="Discuss Your Build"
-                className="w-fit transparent-btn"
-              />
-            </motion.div>
+
+
           </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.4, delay: 0.15 }}
+            className="mt-8 bg-[#17140d] border border-[var(--siteColor3)]/50 p-6 lg:p-10 flex flex-col lg:flex-row justify-between lg:items-center"
+          >
+            <div>
+              <span className="text-xs uppercase tracking-[0.18em] text-[var(--siteColor3)] block mb-4">
+                Tailored Scope
+              </span>
+              <h3 className="text-xl md:text-3xl font-semibold mb-2">
+                Need a Custom Digital Platform?
+              </h3>
+              <p className="text-sm text-white/70 font-light leading-relaxed mb-6">
+                Combine web engineering, SEO, CRM, and AI automation into one cohesive system for your business.
+              </p>
+            </div>
+            <AnimatedButton
+              href="/ContactUs"
+              label="Discuss Your Build"
+              className="w-fit transparent-btn"
+            />
+          </motion.div>
         </div>
       </section>
 
@@ -559,7 +509,7 @@ export default function ITDigitalServicesPage() {
           </div>
         </div>
       </section>
-
+      <Services />
       {/* Division 02: Real Estate & Property Services */}
       <section id="real-estate-services" className="py-16 lg:py-24 bg-white relative">
         <div className="max-w-[1360px] mx-auto px-6">
@@ -599,7 +549,7 @@ export default function ITDigitalServicesPage() {
             >
               <div className="flex items-center gap-2 text-site mb-3 uppercase text-sm tracking-wider">
                 <SignatureIcon width={20} height={20} />
-                02. Real Estate &amp; Property Services
+                Real Estate &amp; Property Services
               </div>
               <h2 className="text-3xl lg:text-[46px] font-medium leading-tight mb-5">
                 Connecting People with the Right Property Opportunities
@@ -622,10 +572,12 @@ export default function ITDigitalServicesPage() {
           <div className="border-t border-black/10 pt-14">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-xs uppercase tracking-[0.2em] text-black/55 block mb-2">
+
+                <div className="flex items-center gap-2 text-site mb-3 uppercase text-sm tracking-wider">
+                  <SignatureIcon width={20} height={20} />
                   Comprehensive Property Support
-                </span>
-                <h3 className="text-2xl lg:text-[38px] font-medium leading-none">
+                </div>
+                <h3 className="text-3xl lg:text-[46px] font-medium leading-tight">
                   Our Real Estate Services
                 </h3>
               </div>

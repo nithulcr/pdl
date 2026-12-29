@@ -31,7 +31,7 @@ import Footer from "./Footer";
 import CEO from "./CEO";
 
 export default function HomePageClient() {
-    const [showContent, setShowContent] = useState(true);
+  const [showContent, setShowContent] = useState(true);
 
   return (
     <div>
