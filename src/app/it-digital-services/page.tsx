@@ -87,14 +87,14 @@ const techServices = [
   },
   {
     id: "08",
-    title: "Search Engine Optimisation (SEO)",
-    category: "Organic Growth",
+    title: "Search Engine Optimisation",
+    category: "SEO | AED |GEO",
     icon: Search,
   },
   {
     id: "09",
     title: "Digital Marketing & Social Media Advertising",
-    category: "Performance",
+    category: "API Integration",
     icon: Megaphone,
   },
   {
@@ -252,9 +252,7 @@ export default function ITDigitalServicesPage() {
                 <p>
                   Today, HOST ON PDL operates across two complementary business divisions — Technology &amp; Digital Solutions and Real Estate &amp; Property Marketing — bringing innovation, market knowledge and personalized service together under one brand.
                 </p>
-                <p>
-                  We combine creative design, technical expertise, search engine optimisation and customer-focused development to build digital platforms that support business growth.
-                </p>
+
               </div>
 
               <div className="flex flex-wrap items-center gap-4 mt-8">

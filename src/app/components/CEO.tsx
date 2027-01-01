@@ -17,7 +17,7 @@ export default function CEO() {
             alt="CEO"
             width={700}
             height={700}
-            className="object-cover f-full  mx-auto max-w-[550px] w-full"
+            className="object-cover   mx-auto max-w-[500px] max-h-[calc(100vh-120px)] w-full"
           />
 
         </div>
@@ -50,7 +50,7 @@ export default function CEO() {
           </div>
 
           <p className="leading-relaxed text-justify font-light">
-            Raju Padinhattayil is the Founder and CEO of HOST ON PDL, with more than 15 years of experience in website development, digital technology, business development and online marketing.
+            Raju Padinhattayil is the Founder and CEO of HOST ON PDL, with more than 15 years of experience in website development, digital technology, business development and online marketing.<br></br>
             Under his leadership, HOST ON PDL has evolved from a website development company in Kerala, India, into an international technology and real estate services business.
             Recognising the growing influence of digital technology in the property industry, he expanded the company's operations into real estate more than six years ago.
             His vision is to combine artificial intelligence, performance marketing, automation and real estate expertise to create a more efficient and customer-focused property-buying experience.

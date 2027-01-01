@@ -17,14 +17,13 @@ import SignatureIcon from "../components/SignatureIcon";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 const caseStudies = [
-  { name: "Raju Padinhatayil", position: "CEO and Founder", image: "/raju.png" },
-  { name: "Nithul KP", position: "Frontend Developer", image: "/ceo-pdl.png" },
-  { name: "Arjun", position: "Frontend Developer", image: "/raju.png" },
-  { name: "Abhishek", position: "Frontend Developer", image: "/ceo-pdl.png" },
-  { name: "Nikhil", position: "Frontend Developer", image: "/raju.png" },
-  { name: "Akhil", position: "Frontend Developer", image: "/ceo-pdl.png" },
-  { name: "Vyshnav", position: "Frontend Developer", image: "/raju.png" },
-  { name: "Gokul", position: "Frontend Developer", image: "/ceo-pdl.png" },
+  { name: "Raju Padinhatayil", position: "CEO and Founder", image: "/businessman.png" },
+  { name: "Madan Lal K Kurumathoor", position: "Senior Programmer", image: "/businessman.png" },
+  { name: "Sreelal Sreedharan", position: "Senior UI / UX", image: "/businessman.png" },
+  { name: "Athul K", position: "Team Lead, Web Deevelopment", image: "/businessman.png" },
+
+  { name: "Nithul KP", position: "Web Developer", image: "/businessman.png" },
+
 ];
 
 const Team = () => {
@@ -99,22 +98,21 @@ const Team = () => {
               <div className=" case-col group hover:-translate-y-[5px] overflow-hidden bg-[#fffdf3] transition-all duration-300 relative">
 
                 {/* Image */}
-                <div className="w-full aspect-[1.2/1.3] relative overflow-hidden bg-gray-100">
+                <div className="w-full aspect-[1.2/1.3] relative overflow-hidden ">
                   <Image
                     src={item.image}
                     alt={item.name}
                     width={800}
                     height={1200}
-                    className="object-cover grayscale w-full h-full group-hover:scale-105 transition-transform duration-500"
+                    className="object-cover hover:grayscale/10 w-full h-full group-hover:scale-105 transition-transform duration-500"
                   />
 
-                  {/* Overlay */}
-                  <div className="absolute inset-0 bg-[#ff572233] mix-blend-overlay group-hover:bg-transparent transition-colors"></div>
+
                 </div>
 
                 {/* Content */}
-                <div className="p-4 md:p-8 md:pb-10">
-                  <h5 className="text-md md:text-[22px] font-bold uppercase mb-2">
+                <div className="p-4 md:p-8 md:pb-10 min-h-[160px]">
+                  <h5 className="text-md md:text-[20px] font-bold uppercase mb-2">
                     {item.name}
                   </h5>
 

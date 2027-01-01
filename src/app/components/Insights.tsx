@@ -35,7 +35,7 @@ export default function Insights() {
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.5 }}
-                        transition={{ duration: 0.5 }} className="heading flex flex-col gap-2 ">
+                        transition={{ duration: 0.5 }} className="heading flex py-4 flex-col gap-2 ">
 
 
                         <div className="flex  gap-2 text-site mb-3 uppercase text-sm  md:justify-start">
@@ -95,9 +95,9 @@ export default function Insights() {
                     viewport={{ once: true, amount: 0.5 }}
                     transition={{ duration: 0.7 }} className="relative  h-full w-full">
 
-                    <div className="bg-img   overflow-hidden  ml-auto max-w-[94%] h-[94%] ">
+                    <div className="bg-img   overflow-hidden  ml-auto max-w-[94%] h-[96%] ">
                         <Image
-                            src="/insights.png"
+                            src="/about.jpeg"
                             alt="Insights"
                             width={1000}
                             height={1000}
@@ -108,7 +108,7 @@ export default function Insights() {
 
 
                         <div className="flex items-center gap-2   uppercase text-sm md:text-md   relative">
-                            <span className="text-3xl md:text-5xl font-black gold-text">7+</span>
+                            <span className="text-3xl md:text-5xl font-black gold-text">15+</span>
                         </div>
                         <h5 className="text-sm">Years navigating both software delivery and Dubai&apos;s market cycles</h5>
 
