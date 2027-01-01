@@ -131,13 +131,13 @@ export default function Features() {
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.5 }}
-                    transition={{ duration: 0.5 }} className="heading flex flex-col gap-2 items-center max-w-[600px] mx-auto mb-8 md:mb-14">
+                    transition={{ duration: 0.5 }} className="heading flex flex-col gap-2 items-center max-w-[600px] mx-auto mb-8 ">
                     <div className="flex items-center gap-2 text-site mb-2 uppercase text-md">
 
                         PLATFORM
                     </div>
                     <h2 ref={fadeRef} className="text-center fade-up-stagger text-3xl lg:text-[54px] font-medium mb-1 leading-none">
-                      All IT Services
+                        All IT Services
                     </h2>
                 </motion.div>
 
@@ -193,7 +193,7 @@ export default function Features() {
                                 </svg>
                                 <p className="text-xs text-center text-gray-600">Shopify</p>
                             </div>
-                             <div className="border border-gray-300 p-4 flex flex-col items-center gap-2 hover:shadow-md transition">
+                            <div className="border border-gray-300 p-4 flex flex-col items-center gap-2 hover:shadow-md transition">
                                 <svg className="w-8 h-8" viewBox="0 0 48 48">
                                     <path fill="#EA4335" d="M24 9.5c3.2 0 6 1.1 8.2 3.2l6.1-6.1C34.5 2.3 29.7 0 24 0 14.7 0 6.7 5.6 2.9 13.7l7.5 5.8C12.2 13.4 17.6 9.5 24 9.5z" />
                                     <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-2.8-.4-4H24v7.6h12.8c-.3 2-1.9 5-5.3 7l8.2 6.4c4.8-4.4 7.6-10.8 7.6-17z" />

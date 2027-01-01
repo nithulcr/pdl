@@ -45,7 +45,7 @@ const BlogsMainDataEn = [
     date: "18-08-2025",
     link: "/",
 
-  }, 
+  },
 
 ];
 
@@ -65,7 +65,7 @@ const BlogsMain = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.5 }}
-          transition={{ duration: 0.5 }} className="heading flex flex-col gap-4 md:flex-row justify-between items-center  mx-auto mb-10 md:mb-14">
+          transition={{ duration: 0.5 }} className="heading flex flex-col gap-4 md:flex-row justify-between items-center  mx-auto mb-10 ">
           <div>
             <div className="flex items-center gap-2 text-site mb-3 uppercase text-sm justify-center md:justify-start">
               <SignatureIcon width={20} height={20} />

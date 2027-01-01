@@ -198,12 +198,13 @@ const CaseStudy = () => {
                             Featured Off-Plan Properties
                         </h2>
                     </div>
-
-                    <AnimatedButton
-                        href=""
-                        label="View More"
-                        className="w-fit transparent-btn2 mt-4 md:mt-0"
-                    />
+                    <div className=" hidden md:block">
+                        <AnimatedButton
+                            href="/Projects"
+                            label="View More"
+                            className="w-fit transparent-btn2 mt-4 md:mt-0"
+                        />
+                    </div>
                 </motion.div>
 
                 {/* Property Cards */}

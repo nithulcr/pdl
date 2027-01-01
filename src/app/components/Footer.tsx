@@ -9,7 +9,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#121212]  text-white font-normal">
       <div className="max-w-[1360px] mx-auto pt-14 lg:pt-24  px-6">
-        <div className="heading flex flex-col gap-4 md:flex-row justify-between md:items-center  mx-auto mb-10 md:mb-14 border-b  border-gray-300 border-dashed pb-7">
+        <div className="heading flex flex-col gap-4 md:flex-row justify-between md:items-center  mx-auto mb-10  border-b  border-gray-300 border-dashed pb-7">
           <div>
 
             <h2 className="text-left fade-up-stagger text-2xl lg:text-[28px] max-w-[340px] font-normal mb-1 leading-tight text-white">
@@ -74,23 +74,23 @@ export default function Footer() {
 
 
 
-                <Link href="/" className="flex gap-4 text-[15px]">
+                <Link href="/AboutUs" className="flex gap-4 text-[15px]">
 
                   About Us
                 </Link>
-                <Link href="/" className="flex gap-4 text-[15px]">
+                <Link href="/Projects" className="flex gap-4 text-[15px]">
 
                   Projects
 
                 </Link>
-                <Link href="/" className="flex gap-4 text-[15px]">
+                <Link href="/it-digital-services" className="flex gap-4 text-[15px]">
 
 
-                  Services
+                  IT & Digital Services
                 </Link>
 
 
-                <Link href="/" className="flex gap-4 text-[15px]">
+                <Link href="/ContactUs" className="flex gap-4 text-[15px]">
 
                   Contact Us
 
@@ -105,25 +105,27 @@ export default function Footer() {
               </h2>
               <ul className="space-y-3 mt-8">
 
-                <li className="flex gap-4 text-[15px]">
+                <Link href="/AboutUs" className="flex gap-4 text-[15px]">
+
+                  About Us
+                </Link>
+                <Link href="/Projects" className="flex gap-4 text-[15px]">
+
+                  Projects
+
+                </Link>
+                <Link href="/it-digital-services" className="flex gap-4 text-[15px]">
 
 
-                  Blogs
-                </li>
-                <li className="flex gap-4 text-[15px]">
-
-                  Careers
-                </li>
-                <li className="flex gap-4 text-[15px]">
+                  IT & Digital Services
+                </Link>
 
 
-                  Blogs
-                </li>
-                <li className="flex gap-4 text-[15px]">
+                <Link href="/ContactUs" className="flex gap-4 text-[15px]">
 
+                  Contact Us
 
-                  Careers
-                </li>
+                </Link>
 
               </ul>
             </div>

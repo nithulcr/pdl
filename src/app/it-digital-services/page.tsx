@@ -93,7 +93,7 @@ const techServices = [
   },
   {
     id: "09",
-    title: "Digital Marketing & Social Media Advertising",
+    title: "Flight, Hotel and Rail (GDS - OATs)",
     category: "API Integration",
     icon: Megaphone,
   },
